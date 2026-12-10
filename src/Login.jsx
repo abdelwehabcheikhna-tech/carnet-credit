@@ -82,6 +82,12 @@ export default function Login() {
             {busy ? (signup ? t.signingUp : t.loggingIn) : (signup ? t.signup : t.login)}
           </button>
         </form>
+
+        <ul className="pitch">
+          <li><span aria-hidden="true">📒</span>{t.pitch1}</li>
+          <li><span aria-hidden="true">💬</span>{t.pitch2}</li>
+          <li><span aria-hidden="true">🌍</span>{t.pitch3}</li>
+        </ul>
       </div>
     </div>
   )
